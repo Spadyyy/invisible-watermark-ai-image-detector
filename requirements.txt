@@ -1,0 +1,9 @@
+# Dependencies used by the Colab notebook
+invisible-watermark
+opencv-python-headless
+Pillow
+numpy
+matplotlib
+pandas
+transformers
+torch
