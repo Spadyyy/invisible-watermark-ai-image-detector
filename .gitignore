@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local experiment data and generated images
+data/
+outputs/
+results/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Secrets and local configuration
+.env
+*.pem
